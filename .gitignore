@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+artifacts/
+cache/
+typechain-types/
+.env
+.env.local
+.DS_Store
